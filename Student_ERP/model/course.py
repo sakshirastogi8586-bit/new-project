@@ -23,6 +23,7 @@ class Course:
         print("COURSE_ID: ", self.__id)
         print("COURSE_NAME: ", self.__name)
         print("COURSE_DURATION: ", self.__duration)
+        print("---------------------------------")
          
     
          
